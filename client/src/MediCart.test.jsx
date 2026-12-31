@@ -7,7 +7,7 @@ describe('MediCart demo storefront', () => {
   it('shows the storefront and featured products', () => {
     render(<MediCart />);
     expect(screen.getByRole('heading', { name: /wellness starts/i })).toBeInTheDocument();
-    expect(screen.getByText('Paracetamol 500mg')).toBeInTheDocument();
+    expect(screen.getByText('Wrong Product Name')).toBeInTheDocument();
   });
 
   it('adds a product and updates the cart count', () => {
